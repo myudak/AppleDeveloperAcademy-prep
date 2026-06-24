@@ -1,0 +1,57 @@
+:root {
+  --bg: #f5f7f9;
+  --paper: #ffffff;
+  --soft: #f0f3f6;
+  --line: #d9e0e7;
+  --line-soft: #e9eef3;
+  --ink: #121417;
+  --muted: #5d6672;
+  --blue: #1f6feb;
+  --green: #168a5a;
+  --red: #d94f3f;
+  --amber: #b7791f;
+  --shadow: 0 16px 38px rgba(18, 20, 23, 0.08);
+  --display: 'Aptos Display', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --sans: Aptos, 'Segoe UI', Candara, sans-serif;
+  --mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-synthesis: none;
+  line-height: 1.45;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--bg);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+  background:
+    linear-gradient(rgba(18, 20, 23, 0.04) 1px, transparent 1px) 0 0 / 42px 42px,
+    linear-gradient(90deg, rgba(18, 20, 23, 0.04) 1px, transparent 1px) 0 0 / 42px 42px,
+    linear-gradient(135deg, rgba(31, 111, 235, 0.08), transparent 42%),
+    var(--bg);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: rgba(31, 111, 235, 0.2);
+}
+
+a {
+  color: inherit;
+}
